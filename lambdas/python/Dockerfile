@@ -1,5 +1,5 @@
 # Use AWS Lambda Python base image
-FROM public.ecr.aws/lambda/python:3.15.2026.12.14.19
+FROM public.ecr.aws/lambda/python:3.15.2026.12.15.17
 
 # Copy function code
 COPY lambda_function.py ${LAMBDA_TASK_ROOT}
